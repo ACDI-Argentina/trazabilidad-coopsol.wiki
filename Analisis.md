@@ -9,12 +9,8 @@ Luego de una charla inicial, se decidió comenzar con un registro en blockchain 
 * Cantidad de colmenas
 * Apiarios. (gelocalización, # colmenas,..)
 * Fecha de inicio de actividades.
-* Documentos que respalden lo anterior y se crean convienentes de incluir (Imagenes, o pdfs).
-  
-Otros a considerar
-* CUIT
 * Localidad
-* Codigo RENAPA
+* Documentos que respalden lo anterior y se crean convienentes de incluir (Imagenes, o pdfs).
 
 
 Actualmente se cuenta con un sistema de gestión de productores y movimientos desarrollado por la Universidad Nacional de Santiago del Estero
